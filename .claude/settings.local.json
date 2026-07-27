@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(winget install --id CoreyButler.NVMforWindows --accept-source-agreements --accept-package-agreements)"
+    ]
+  }
+}
